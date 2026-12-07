@@ -40,7 +40,7 @@ flowchart LR
 | Formato del mensaje | JSON (`Jackson2JsonMessageConverter`) |
 
 > [!NOTE]
-> El productor no forma parte de este repositorio. Puedes simularlo como se explica en [Probar el envío de un pedido](#-probar-el-envío-de-un-pedido).
+> El productor es [producto-service-async](https://github.com/Diego3126/producto-service-async). También puedes simularlo como se explica en [Probar el envío de un pedido](#-probar-el-envío-de-un-pedido).
 
 ## 📂 Estructura
 
